@@ -45,7 +45,7 @@ Connect the server, then paste the rule that makes that agent call `annotate_pla
 
 | Agent | Page |
 | --- | --- |
-| Claude Code | [claude-code/README.md](Claude-Code) |
-| Codex | [codex/README.md](Codex) |
-| Cursor | [cursor/README.md](Cursor) |
-| OpenCode | [opencode/README.md](OpenCode) |
+| Claude Code | [claude-code/README.md](Installation-guide-Claude-Code) |
+| Codex | [codex/README.md](Installation-guide-Codex) |
+| Cursor | [cursor/README.md](Installation-guide-Cursor) |
+| OpenCode | [opencode/README.md](Installation-guide-OpenCode) |

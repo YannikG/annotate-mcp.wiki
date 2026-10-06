@@ -24,7 +24,7 @@ Settings:
 
 Set `Annotate__TrustedStoryDomains__0` to the host. The next host is `Annotate__TrustedStoryDomains__1`.
 
-Read [docs/design.md](Design) and [docs/vocabulary.md](Vocabulary) before changing the code. Read [docs/ui.md](UI) before changing `Components/` or `wwwroot/css/`.
+Read [docs/design.md](Design) and [docs/vocabulary.md](https://github.com/YannikG/annotate-mcp/blob/main/docs/vocabulary.md) before changing the code. Read [docs/ui.md](https://github.com/YannikG/annotate-mcp/blob/main/docs/ui.md) before changing `Components/` or `wwwroot/css/`.
 
 `build/check.sh` runs `dotnet format --verify-no-changes`, `ast-grep scan`, `ast-grep test`, `build/source-limits.sh`, `build/publish-wiki-test.sh`, `dotnet build`, and `dotnet test`. The line script fails when a `.cs` or `.razor` file under `src/` or `tests/`, or a `.css` file under `src/Annotate.Web`, is over 500 physical lines. It skips `bin`, `obj`, `Migrations`, and `*.g.cs`.
 
