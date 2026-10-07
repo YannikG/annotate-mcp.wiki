@@ -8,13 +8,15 @@ Use as much of it as you want. Open it when you want a better place to read a pl
 
 ## Start
 
-[Install the server](Installation-guide). Then connect the agent you use.
-
-- [Claude Code](Installation-guide-Claude-Code)
-- [Codex](Installation-guide-Codex)
-- [Cursor](Installation-guide-Cursor)
-- [OpenCode](Installation-guide-OpenCode)
-
-The published image does not exist until the first `v*` tag. Until then, [manual deployment](Manual-deployment) is how you run this checkout.
+[Install the server](Installation-guide), then pick your agent from the [Agents](Installation-guide#agents) table on that page. The published image does not exist until the first `v*` tag; until then [manual deployment](Manual-deployment) runs this checkout.
 
 People changing Annotate start at the [development guide](Development-guide). Issues and pull requests are in the [contribution guide](Contribution-guide).
+
+## Use the product
+
+- [How a review works](How-a-review-works)
+- [Annotating a plan](Annotating-a-plan)
+- [Projects and plans](Projects-and-plans)
+- [Dashboard](Dashboard)
+- [Decision fences](Decision-fences)
+- [MCP tools](MCP-tools)
