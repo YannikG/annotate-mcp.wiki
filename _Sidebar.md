@@ -1,18 +1,21 @@
 **Use it**
 
 * [Home](Home)
-* [How a review works](How-a-review-works)
-* [Annotating a plan](Annotating-a-plan)
-* [Projects and plans](Projects-and-plans)
-* [Dashboard](Dashboard)
-* [Decision fences](Decision-fences)
-* [MCP tools](MCP-tools)
-* [Agent skills](Agent-skills)
 * [Installation guide](Installation-guide)
   * [Claude Code](Installation-guide-Claude-Code)
   * [Codex](Installation-guide-Codex)
   * [Cursor](Installation-guide-Cursor)
   * [OpenCode](Installation-guide-OpenCode)
+* [Review a plan](Review-a-plan)
+* [Review a document](Review-a-document)
+* [Images and diagrams](Images-and-diagrams)
+* [References, figures, and tables](References-figures-and-tables)
+* [Compare revisions](Compare-revisions)
+* [Export](Export)
+* [Dashboard and projects](Dashboard)
+* [Agent skills](Agent-skills)
+* [MCP tools](MCP-tools)
+* [Troubleshooting](Troubleshooting)
 
 **Work on it**
 

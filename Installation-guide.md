@@ -116,3 +116,5 @@ Each page connects the server and gives the rule that makes that agent call `ann
 | OpenCode | [opencode/README.md](Installation-guide-OpenCode) |
 
 After the server is connected, install the [agent skills](Agent-skills). They teach the agent how to write and revise plans and documents for Annotate.
+
+Then ask the agent for a plan and [review it](Review-a-plan). If something fails, see [troubleshooting](Troubleshooting).
