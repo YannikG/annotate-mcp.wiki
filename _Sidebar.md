@@ -13,7 +13,6 @@
   * [Codex](Installation-guide-Codex)
   * [Cursor](Installation-guide-Cursor)
   * [OpenCode](Installation-guide-OpenCode)
-* [Manual deployment](Manual-deployment)
 
 **Work on it**
 

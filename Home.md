@@ -8,7 +8,7 @@ Use as much of it as you want. Open it when you want a better place to read a pl
 
 ## Start
 
-[Install the server](Installation-guide), then pick your agent from the [Agents](Installation-guide#agents) table on that page. The published image does not exist until the first `v*` tag; until then [manual deployment](Manual-deployment) runs this checkout.
+[Install the server](Installation-guide) from the published Docker image, then pick your agent from the [Agents](Installation-guide#agents) table on that page. If `docker pull` fails with `denied` or `not found`, no release has been tagged yet, and the [development guide](Development-guide#build-from-source) builds it from a clone.
 
 People changing Annotate start at the [development guide](Development-guide). Issues and pull requests are in the [contribution guide](Contribution-guide).
 
