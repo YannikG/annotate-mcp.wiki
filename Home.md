@@ -20,3 +20,4 @@ People changing Annotate start at the [development guide](Development-guide). Is
 - [Dashboard](Dashboard)
 - [Decision fences](Decision-fences)
 - [MCP tools](MCP-tools)
+- [Agent skills](Agent-skills)

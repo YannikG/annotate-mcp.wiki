@@ -7,6 +7,7 @@
 * [Dashboard](Dashboard)
 * [Decision fences](Decision-fences)
 * [MCP tools](MCP-tools)
+* [Agent skills](Agent-skills)
 * [Installation guide](Installation-guide)
   * [Claude Code](Installation-guide-Claude-Code)
   * [Codex](Installation-guide-Codex)
