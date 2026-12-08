@@ -13,6 +13,7 @@
 * [Compare revisions](Compare-revisions)
 * [Export](Export)
 * [Dashboard and projects](Dashboard)
+* [Search](Search)
 * [Agent skills](Agent-skills)
 * [MCP tools](MCP-tools)
 * [Troubleshooting](Troubleshooting)

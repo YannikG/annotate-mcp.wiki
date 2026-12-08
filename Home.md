@@ -31,12 +31,13 @@ The [installation guide](Installation-guide) covers Compose, updates, story host
 ## Guides
 
 - [Review a plan](Review-a-plan): annotate, answer decisions, request changes or approve.
-- [Review a document](Review-a-document): accept, lock sections, make it read-only, use folders.
+- [Review a document](Review-a-document): accept, lock sections, make it read-only, use folders and drag documents into them.
 - [Images and diagrams](Images-and-diagrams): stored pictures and Mermaid diagrams.
 - [References, figures, and tables](References-figures-and-tables): numbered sources and captions.
 - [Compare revisions](Compare-revisions): what changed since the last round.
 - [Export](Export): the HTML report and the Markdown download.
 - [Dashboard and projects](Dashboard): the start page and the project pages.
+- [Search](Search): jump to any project, plan, or document with Cmd+K or Ctrl+K.
 - [Agent skills](Agent-skills): teach the agent to write for Annotate.
 - [MCP tools](MCP-tools): what each tool does.
 - [Troubleshooting](Troubleshooting): common errors and what to do.
